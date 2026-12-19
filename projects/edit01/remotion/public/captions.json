@@ -1,0 +1,814 @@
+[
+{
+"text": "dengan",
+"startMs": 80,
+"endMs": 350,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " senang",
+"startMs": 350,
+"endMs": 630,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " hati",
+"startMs": 710,
+"endMs": 890,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " lo",
+"startMs": 940,
+"endMs": 1020,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " copy",
+"startMs": 1020,
+"endMs": 1250,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " video",
+"startMs": 1250,
+"endMs": 1530,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue,",
+"startMs": 1540,
+"endMs": 1820,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 1820,
+"endMs": 1910,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gak",
+"startMs": 1910,
+"endMs": 2000,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " apa-apa",
+"startMs": 2000,
+"endMs": 2210,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " banget",
+"startMs": 2210,
+"endMs": 2350,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " jangan",
+"startMs": 2480,
+"endMs": 2690,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " pake",
+"startMs": 2690,
+"endMs": 2880,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " izin,",
+"startMs": 2880,
+"endMs": 3220,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " lo",
+"startMs": 3220,
+"endMs": 3290,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " copy",
+"startMs": 3340,
+"endMs": 3570,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " aja,",
+"startMs": 3580,
+"endMs": 3890,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " mau",
+"startMs": 3940,
+"endMs": 4120,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " materinya,",
+"startMs": 4130,
+"endMs": 4880,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " mau",
+"startMs": 4880,
+"endMs": 5130,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " deliverynya,",
+"startMs": 5190,
+"endMs": 6300,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " tonalitinya,",
+"startMs": 6300,
+"endMs": 7190,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " whatever",
+"startMs": 7190,
+"endMs": 7590,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 7600,
+"endMs": 7720,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " is,",
+"startMs": 7720,
+"endMs": 7990,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " copy",
+"startMs": 7990,
+"endMs": 8280,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " aja",
+"startMs": 8290,
+"endMs": 8510,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " semua",
+"startMs": 8510,
+"endMs": 8900,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " tapi",
+"startMs": 8980,
+"endMs": 9150,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " just",
+"startMs": 9150,
+"endMs": 9400,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " know",
+"startMs": 9400,
+"endMs": 9650,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " there's",
+"startMs": 9650,
+"endMs": 10070,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " two",
+"startMs": 10080,
+"endMs": 10270,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " things",
+"startMs": 10270,
+"endMs": 10650,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 10650,
+"endMs": 10820,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " cannot",
+"startMs": 10850,
+"endMs": 11220,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " copy",
+"startMs": 11220,
+"endMs": 11470,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " from",
+"startMs": 11470,
+"endMs": 11720,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " me",
+"startMs": 11720,
+"endMs": 11900,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " which",
+"startMs": 11980,
+"endMs": 12240,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " is",
+"startMs": 12240,
+"endMs": 12370,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 12370,
+"endMs": 12530,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " consistency",
+"startMs": 12610,
+"endMs": 13310,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " part,",
+"startMs": 13310,
+"endMs": 13780,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 13780,
+"endMs": 14060,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " authority",
+"startMs": 14060,
+"endMs": 14900,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " part",
+"startMs": 14900,
+"endMs": 15290,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 15380,
+"endMs": 15580,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " been",
+"startMs": 15580,
+"endMs": 15930,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " doing",
+"startMs": 16010,
+"endMs": 16430,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " this",
+"startMs": 16430,
+"endMs": 16790,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " sh*t",
+"startMs": 16840,
+"endMs": 17200,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " since",
+"startMs": 17200,
+"endMs": 17860,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " like",
+"startMs": 17860,
+"endMs": 18400,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " last",
+"startMs": 18400,
+"endMs": 18850,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " year,",
+"startMs": 18850,
+"endMs": 19360,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 19440,
+"endMs": 19630,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " I",
+"startMs": 19630,
+"endMs": 19690,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " kept",
+"startMs": 19690,
+"endMs": 19960,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 19960,
+"endMs": 20090,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " coming",
+"startMs": 20090,
+"endMs": 20490,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " back",
+"startMs": 20500,
+"endMs": 20750,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 20820,
+"endMs": 20900,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 20900,
+"endMs": 21100,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " dan",
+"startMs": 21170,
+"endMs": 21270,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " otoritas",
+"startMs": 21270,
+"endMs": 21720,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 21720,
+"endMs": 21890,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " yang",
+"startMs": 21890,
+"endMs": 22120,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " udah",
+"startMs": 22120,
+"endMs": 22350,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 22350,
+"endMs": 22520,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " dapetin",
+"startMs": 22520,
+"endMs": 22910,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " puluhan",
+"startMs": 22910,
+"endMs": 23310,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " juta",
+"startMs": 23310,
+"endMs": 23600,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " views,",
+"startMs": 23600,
+"endMs": 24010,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " puluhan",
+"startMs": 24010,
+"endMs": 24290,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " ribu",
+"startMs": 24360,
+"endMs": 24490,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " dolar,",
+"startMs": 24570,
+"endMs": 24920,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " dan",
+"startMs": 24920,
+"endMs": 25110,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " lain-lain",
+"startMs": 25110,
+"endMs": 25700,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " maybe",
+"startMs": 25780,
+"endMs": 26190,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 26190,
+"endMs": 26490,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " don't",
+"startMs": 26490,
+"endMs": 26980,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " have",
+"startMs": 26980,
+"endMs": 27370,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " it,",
+"startMs": 27370,
+"endMs": 27600,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gitu",
+"startMs": 27600,
+"endMs": 27670,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " makanya",
+"startMs": 27670,
+"endMs": 27960,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 27960,
+"endMs": 28110,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " bisa",
+"startMs": 28110,
+"endMs": 28320,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " ngomong",
+"startMs": 28320,
+"endMs": 28670,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " kayak",
+"startMs": 28670,
+"endMs": 28870,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gini",
+"startMs": 28870,
+"endMs": 29070,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " karena",
+"startMs": 29070,
+"endMs": 29380,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " I've",
+"startMs": 29380,
+"endMs": 29580,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " done",
+"startMs": 29580,
+"endMs": 29790,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " this",
+"startMs": 29790,
+"endMs": 29950,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " sh*t,",
+"startMs": 30020,
+"endMs": 30440,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 30440,
+"endMs": 30660,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " I",
+"startMs": 30660,
+"endMs": 30730,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " have",
+"startMs": 30730,
+"endMs": 30990,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 31070,
+"endMs": 31240,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " authority",
+"startMs": 31240,
+"endMs": 31890,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 31910,
+"endMs": 32040,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " talk",
+"startMs": 32040,
+"endMs": 32330,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " about",
+"startMs": 32330,
+"endMs": 32700,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 32700,
+"endMs": 32900,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " cuman",
+"startMs": 32950,
+"endMs": 33150,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " kalo",
+"startMs": 33150,
+"endMs": 33340,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " bisa",
+"startMs": 33340,
+"endMs": 33530,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " lo",
+"startMs": 33610,
+"endMs": 33650,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " mau copas,",
+"startMs": 33650,
+"endMs": 34070,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " silahkan",
+"startMs": 34130,
+"endMs": 34500,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " aja,",
+"startMs": 34500,
+"endMs": 34820,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gue",
+"startMs": 34860,
+"endMs": 35040,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " gak",
+"startMs": 35050,
+"endMs": 35250,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " ada",
+"startMs": 35260,
+"endMs": 35470,
+"timestampMs": null,
+"confidence": null
+},
+{
+"text": " masalah",
+"startMs": 35470,
+"endMs": 36000,
+"timestampMs": null,
+"confidence": null
+}
+]

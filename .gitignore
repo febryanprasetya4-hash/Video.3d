@@ -3,3 +3,6 @@ __pycache__/
 *_clips/
 # Project videos stay out of git (personal footage, large); B-roll is re-downloadable (see broll/SUMBER.md)
 projects/**/*.mp4
+node_modules/
+projects/*/remotion/public/*.otf
+projects/*/remotion/out/
