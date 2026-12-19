@@ -3,7 +3,7 @@
 
 Subcommands
   probe       VIDEO                         show duration, size, fps, audio
-  transcribe  VIDEO [--lang id] [--model small] [--workdir DIR]
+  transcribe  VIDEO [--lang auto|en|id|...] [--model small] [--workdir DIR]
   cut         VIDEO --start T --end T -o OUT [render options]
   batch       VIDEO --plan clips.json [render options]
 
@@ -105,6 +105,10 @@ def hyperframes_cmd():
 
 
 # ------------------------------------------------------------ transcribe
+COMMON_LANGS = {"en", "id", "ms", "jv", "su", "es", "pt", "fr", "de", "it", "nl", "ru", "tr", "ar",
+                "hi", "ja", "ko", "zh", "th", "vi", "tl"}
+
+
 def group_lines(words, pause=0.6, max_words=22):
     """Group word timings into readable lines, breaking at sentence ends and pauses."""
     lines, cur = [], []
@@ -134,12 +138,18 @@ def cmd_transcribe(a):
     run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(video), "-vn", "-ac", "1", "-ar", "16000", str(audio)])
 
     env = dict(os.environ, NODE_USE_ENV_PROXY="1")
-    cmd = hyperframes_cmd() + ["transcribe", str(audio), "--json", "-m", a.model]
-    if a.lang:
-        cmd += ["-l", a.lang]
+    lang = (a.lang or "auto").lower()
+    lang = {"english": "en", "inggris": "en", "indonesia": "id", "indonesian": "id"}.get(lang, lang)
+    model = a.model or ("small.en" if lang == "en" else "small")
+    if lang != "en" and model.endswith(".en"):
+        die(f"model {model} is English-only; use a multilingual model (e.g. small) for lang={lang}")
+    a.model = model
+    cmd = hyperframes_cmd() + ["transcribe", str(audio), "--json", "-m", model]
+    if lang != "auto":
+        cmd += ["-l", lang]
     if a.engine:
         cmd += ["-e", a.engine]
-    print(f"transcribing with whisper '{a.model}' (lang={a.lang or 'auto'}) ...", file=sys.stderr)
+    print(f"transcribing with whisper '{a.model}' (lang={lang}) ...", file=sys.stderr)
     r = subprocess.run(cmd, cwd=wd, env=env, capture_output=True, text=True)
     try:
         res = json.loads(r.stdout.strip().splitlines()[-1])
@@ -159,9 +169,15 @@ def cmd_transcribe(a):
         for ln in lines:
             f.write(f"[{fmt_time(ln['start'])} - {fmt_time(ln['end'])}] {ln['text']}\n")
     audio.unlink(missing_ok=True)
+    detected = res.get("detectedLanguage")
+    warning = None
+    if lang == "auto" and detected and detected not in COMMON_LANGS:
+        warning = (f"auto-detect picked '{detected}', which is unusual; the transcript may be poor. "
+                   f"Re-run with --lang id or --lang en (or the right code).")
+        print(f"warning: {warning}", file=sys.stderr)
     info = probe(video)
     print(json.dumps({
-        "ok": True, "workdir": str(wd), "words": len(words), "lines": len(lines),
+        "ok": True, "warning": warning, "language": res.get("detectedLanguage") or lang, "model": model, "workdir": str(wd), "words": len(words), "lines": len(lines),
         "duration": round(info["duration"], 2),
         "segments_txt": str(wd / "segments.txt"), "words_json": str(wd / "words.json"),
     }, indent=1))
@@ -411,8 +427,10 @@ def main():
 
     p = sub.add_parser("transcribe")
     p.add_argument("video")
-    p.add_argument("--lang", default="id", help="language code, e.g. id, en; '' for auto")
-    p.add_argument("--model", default="small", help="tiny, base, small, medium, large-v3 (+ .en variants)")
+    p.add_argument("--lang", default="auto",
+                   help="auto (detect), en, id, or any whisper language code (ja, ms, es, ...)")
+    p.add_argument("--model", help="default: small.en for en, small otherwise. "
+                   "tiny, base, small, medium, large-v3 (+ .en variants for English)")
     p.add_argument("--engine", help="auto, whisper, parakeet")
     p.add_argument("--workdir")
     p.set_defaults(fn=cmd_transcribe)

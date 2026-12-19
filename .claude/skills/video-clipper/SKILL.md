@@ -1,6 +1,6 @@
 ---
 name: video-clipper
-description: Free, local clipping of long videos (podcasts, interviews, streams, webinars, vlogs) into short captioned clips for TikTok, Reels and YouTube Shorts. Transcribes with local whisper, picks the strongest moments from the transcript, then cuts, reframes to 9:16 / 1:1 and burns word-by-word highlighted captions with ffmpeg. No account, no credits, no watermark, nothing uploaded. Use for "clip this video", "bikin shorts/reels/tiktok dari video ini", "potong bagian terbaik", "highlight", "ngeclip".
+description: Free, local clipping of long videos in English, Indonesian or any whisper language (podcasts, interviews, streams, webinars, vlogs) into short captioned clips for TikTok, Reels and YouTube Shorts. Transcribes with local whisper, picks the strongest moments from the transcript, then cuts, reframes to 9:16 / 1:1 and burns word-by-word highlighted captions with ffmpeg. No account, no credits, no watermark, nothing uploaded. Use for "clip this video", "make shorts/reels from this", "bikin shorts/reels/tiktok dari video ini", "potong bagian terbaik", "highlight", "ngeclip".
 ---
 
 # Video clipper (local, free)
@@ -19,21 +19,25 @@ Use a file the user gave or put in the project. Run `python3 $CLIP probe VIDEO` 
 
 ### 2. Transcribe
 ```bash
-python3 $CLIP transcribe VIDEO --lang id          # en, ja, ... ; --lang "" for auto-detect
+python3 $CLIP transcribe VIDEO --lang en      # English  -> model small.en (most accurate for English)
+python3 $CLIP transcribe VIDEO --lang id      # Indonesian -> model small
+python3 $CLIP transcribe VIDEO                # auto-detect (default) -> model small
 ```
-- Default model `small` (good for Indonesian, ~0.4x realtime on CPU). Use `--model medium` for hard audio, `base` for speed, `small.en` / `medium.en` for English only.
-- Output goes to `<video>_clips/`: `segments.txt` (timestamped lines, the thing to read), `segments.json`, `words.json` (word timings used for captions).
+- **Pass `--lang` whenever the language is known** (the user said so, the title/filename makes it obvious, or a first run showed it). Auto-detect can misfire on short, noisy or accented audio, e.g. tag Indonesian as Latin; the result then carries a `warning` and you must re-run with the right `--lang`. Any whisper code works (`ms`, `jv`, `ja`, `es`, ...).
+- Mixed Indonesian–English speech: use `--lang id` (whisper keeps English words inside Indonesian sentences fairly well); use `--lang en` only if English dominates.
+- Models: default `small.en` for English, `small` otherwise (~0.4x realtime on CPU). `--model medium` / `medium.en` for hard audio, `base` / `base.en` for speed. `.en` models are English-only and are refused for other languages.
+- Output goes to `<video>_clips/`: `segments.txt` (timestamped lines, the thing to read), `segments.json`, `words.json` (word timings used for captions). The JSON result reports `language` and `model`.
 - First run downloads the whisper model from huggingface.co. If it fails with a network/proxy error, the environment must allow `huggingface.co` and its CDN (`us.aws.cdn.hf.co`); the script already sets `NODE_USE_ENV_PROXY=1`.
 
 ### 3. Pick moments (your judgement — this is the core of the job)
 Read `segments.txt` in full. Choose clips that:
-- **Hook in the first 1–3 s**: a bold claim, a question, a number, conflict, a surprising line. Start *on* that line, not on filler ("jadi", "eh", "oke", greetings).
-- **Stand alone**: one idea, understandable without the rest of the video; no dangling "seperti tadi saya bilang".
+- **Hook in the first 1–3 s**: a bold claim, a question, a number, conflict, a surprising line. Start *on* that line, not on filler (EN: "so", "um", "you know", "anyway"; ID: "jadi", "eh", "oke", "nah"; greetings and intros).
+- **Stand alone**: one idea, understandable without the rest of the video; no dangling references ("like I said earlier", "seperti tadi saya bilang").
 - **End on a payoff**: punchline, conclusion, or a strong line. Never cut mid-sentence; end at a line end plus ~0.2–0.4 s.
 - **Length**: 20–60 s for Shorts/Reels/TikTok (15–90 s is the hard range) unless the user says otherwise.
 - Don't overlap clips; prefer variety of topics.
 
-Default 3–5 clips (more for long videos, ~1 per 5–8 min). Write the plan and show it to the user as a table (no, title, start–end, length, hook line, why it works, score 1–10) before rendering, unless they asked you to just go ahead.
+Write titles, hooks and the plan table in the language the user is chatting in; captions always follow the spoken language. Default 3–5 clips (more for long videos, ~1 per 5–8 min). Write the plan and show it to the user as a table (no, title, start–end, length, hook line, why it works, score 1–10) before rendering, unless they asked you to just go ahead.
 
 Plan file (`clips.json`):
 ```json
@@ -42,7 +46,7 @@ Plan file (`clips.json`):
   {"title": "Satu klip satu ide",   "start": 19.5,     "end": 28.3}
 ]}
 ```
-`hook` (optional) is a short title box at the top; keep it ≤ 6 words, in the video's language. Snap `start`/`end` to word times from `segments.txt`, starting ~0.1 s before the first word.
+`hook` (optional) is a short title box at the top; keep it ≤ 6 words, written in the video's language (English video → English hook, Indonesian → Indonesian) unless the user asks otherwise. Snap `start`/`end` to word times from `segments.txt`, starting ~0.1 s before the first word.
 
 ### 4. Render
 ```bash
