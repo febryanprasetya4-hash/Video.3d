@@ -25,6 +25,7 @@ from pathlib import Path
 
 API_IMG = "https://pixabay.com/api/"
 API_VID = "https://pixabay.com/api/videos/"
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) video-editing-assets/1.0", "Accept": "application/json"}
 LICENCE = "Pixabay Content License (https://pixabay.com/service/license-summary/)"
 
 
@@ -35,6 +36,9 @@ def die(msg):
 
 def key():
     k = os.environ.get("PIXABAY_API_KEY", "").strip()
+    local = Path.home() / ".config" / "pixabay" / "key"
+    if not k and local.exists():
+        k = local.read_text().strip()
     if not k:
         die("PIXABAY_API_KEY is not set. Add it as an environment variable in the cloud "
             "environment settings (Video.3d -> Edit -> Environment variables) and start a new session.")
@@ -45,7 +49,7 @@ def call(url, params):
     params = dict(params, key=key())
     q = urllib.parse.urlencode({k: v for k, v in params.items() if v not in (None, "")})
     try:
-        with urllib.request.urlopen(f"{url}?{q}", timeout=60) as r:
+        with urllib.request.urlopen(urllib.request.Request(f"{url}?{q}", headers=UA), timeout=60) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
         body = e.read()[:300].decode(errors="replace")
@@ -125,7 +129,7 @@ def get(kind, ident, a):
         size = f"{h.get('imageWidth')}x{h.get('imageHeight')}"
     name = a.name or f"{slug(h.get('tags', ''))}-{h['id']}"
     dest = outdir / f"{name}{ext}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (video-editing-assets)"})
+    req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=300) as r:
         dest.write_bytes(r.read())
     entry = {"file": dest.name, "id": h["id"], "type": kind, "user": h.get("user"), "page": h.get("pageURL"),

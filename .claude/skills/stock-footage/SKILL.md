@@ -32,4 +32,4 @@ Everything on Pixabay is under the **Pixabay Content License**: free for commerc
 - Match look: grade footage with media-use LUTs so stock and own footage feel the same.
 
 ## Setup
-`PIXABAY_API_KEY` must be set as an **environment variable** in the cloud environment (Pixabay takes the key as a URL parameter, so a header-injected network secret doesn't work). Hosts `pixabay.com` and `cdn.pixabay.com` must be allowed. Without the key the script stops with instructions. API limit: 100 requests/minute; cache results instead of re-searching.
+`PIXABAY_API_KEY` must be set as an **environment variable** in the cloud environment (Pixabay takes the key as a URL parameter, so a header-injected network secret doesn't work). Hosts `pixabay.com` and `cdn.pixabay.com` must be allowed. As a session-only fallback the script also reads `~/.config/pixabay/key` (outside the repo; never commit a key). Without either it stops with instructions. Requests send a browser-style User-Agent: Pixabay's Cloudflare returns `error code: 1010` to Python's default one. API limit: 100 requests/minute; cache results instead of re-searching.
