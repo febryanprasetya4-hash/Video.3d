@@ -1,0 +1,11 @@
+{
+ "video": "/home/user/Video.3d/projects/edit01/source.mp4",
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 36.1,
+   "index": 1,
+   "duration": 36.1
+  }
+ ]
+}

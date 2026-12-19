@@ -1,0 +1,698 @@
+[
+  {
+    "text": "dengan",
+    "start": 0.08,
+    "end": 0.35,
+    "id": "w0"
+  },
+  {
+    "text": "senang",
+    "start": 0.35,
+    "end": 0.63,
+    "id": "w1"
+  },
+  {
+    "text": "hati",
+    "start": 0.71,
+    "end": 0.89,
+    "id": "w2"
+  },
+  {
+    "text": "lo",
+    "start": 0.94,
+    "end": 1.02,
+    "id": "w3"
+  },
+  {
+    "text": "copy",
+    "start": 1.02,
+    "end": 1.25,
+    "id": "w4"
+  },
+  {
+    "text": "video",
+    "start": 1.25,
+    "end": 1.53,
+    "id": "w5"
+  },
+  {
+    "text": "gue,",
+    "start": 1.54,
+    "end": 1.82,
+    "id": "w6"
+  },
+  {
+    "text": "gue",
+    "start": 1.82,
+    "end": 1.91,
+    "id": "w7"
+  },
+  {
+    "text": "gak",
+    "start": 1.91,
+    "end": 2,
+    "id": "w8"
+  },
+  {
+    "text": "apa-apa",
+    "start": 2,
+    "end": 2.21,
+    "id": "w9"
+  },
+  {
+    "text": "banget",
+    "start": 2.21,
+    "end": 2.35,
+    "id": "w10"
+  },
+  {
+    "text": "jangan",
+    "start": 2.48,
+    "end": 2.69,
+    "id": "w11"
+  },
+  {
+    "text": "pake",
+    "start": 2.69,
+    "end": 2.88,
+    "id": "w12"
+  },
+  {
+    "text": "easy,",
+    "start": 2.88,
+    "end": 3.22,
+    "id": "w13"
+  },
+  {
+    "text": "lo",
+    "start": 3.22,
+    "end": 3.29,
+    "id": "w14"
+  },
+  {
+    "text": "copy",
+    "start": 3.34,
+    "end": 3.57,
+    "id": "w15"
+  },
+  {
+    "text": "aja,",
+    "start": 3.58,
+    "end": 3.89,
+    "id": "w16"
+  },
+  {
+    "text": "mau",
+    "start": 3.94,
+    "end": 4.12,
+    "id": "w17"
+  },
+  {
+    "text": "materinya,",
+    "start": 4.13,
+    "end": 4.88,
+    "id": "w18"
+  },
+  {
+    "text": "mau",
+    "start": 4.88,
+    "end": 5.13,
+    "id": "w19"
+  },
+  {
+    "text": "deliverynya,",
+    "start": 5.19,
+    "end": 6.3,
+    "id": "w20"
+  },
+  {
+    "text": "tonalitinya,",
+    "start": 6.3,
+    "end": 7.19,
+    "id": "w21"
+  },
+  {
+    "text": "whatever",
+    "start": 7.19,
+    "end": 7.59,
+    "id": "w22"
+  },
+  {
+    "text": "it",
+    "start": 7.6,
+    "end": 7.72,
+    "id": "w23"
+  },
+  {
+    "text": "is,",
+    "start": 7.72,
+    "end": 7.99,
+    "id": "w24"
+  },
+  {
+    "text": "copy",
+    "start": 7.99,
+    "end": 8.28,
+    "id": "w25"
+  },
+  {
+    "text": "aja",
+    "start": 8.29,
+    "end": 8.51,
+    "id": "w26"
+  },
+  {
+    "text": "semua",
+    "start": 8.51,
+    "end": 8.9,
+    "id": "w27"
+  },
+  {
+    "text": "tapi",
+    "start": 8.98,
+    "end": 9.15,
+    "id": "w28"
+  },
+  {
+    "text": "just",
+    "start": 9.15,
+    "end": 9.4,
+    "id": "w29"
+  },
+  {
+    "text": "know",
+    "start": 9.4,
+    "end": 9.65,
+    "id": "w30"
+  },
+  {
+    "text": "there's",
+    "start": 9.65,
+    "end": 10.07,
+    "id": "w31"
+  },
+  {
+    "text": "two",
+    "start": 10.08,
+    "end": 10.27,
+    "id": "w32"
+  },
+  {
+    "text": "things",
+    "start": 10.27,
+    "end": 10.65,
+    "id": "w33"
+  },
+  {
+    "text": "you",
+    "start": 10.65,
+    "end": 10.82,
+    "id": "w34"
+  },
+  {
+    "text": "cannot",
+    "start": 10.85,
+    "end": 11.22,
+    "id": "w35"
+  },
+  {
+    "text": "copy",
+    "start": 11.22,
+    "end": 11.47,
+    "id": "w36"
+  },
+  {
+    "text": "from",
+    "start": 11.47,
+    "end": 11.72,
+    "id": "w37"
+  },
+  {
+    "text": "me",
+    "start": 11.72,
+    "end": 11.9,
+    "id": "w38"
+  },
+  {
+    "text": "which",
+    "start": 11.98,
+    "end": 12.24,
+    "id": "w39"
+  },
+  {
+    "text": "is",
+    "start": 12.24,
+    "end": 12.37,
+    "id": "w40"
+  },
+  {
+    "text": "the",
+    "start": 12.37,
+    "end": 12.53,
+    "id": "w41"
+  },
+  {
+    "text": "consistency",
+    "start": 12.61,
+    "end": 13.31,
+    "id": "w42"
+  },
+  {
+    "text": "part,",
+    "start": 13.31,
+    "end": 13.78,
+    "id": "w43"
+  },
+  {
+    "text": "and",
+    "start": 13.78,
+    "end": 14.06,
+    "id": "w44"
+  },
+  {
+    "text": "authority",
+    "start": 14.06,
+    "end": 14.9,
+    "id": "w45"
+  },
+  {
+    "text": "part",
+    "start": 14.9,
+    "end": 15.29,
+    "id": "w46"
+  },
+  {
+    "text": "gue",
+    "start": 15.38,
+    "end": 15.58,
+    "id": "w47"
+  },
+  {
+    "text": "been",
+    "start": 15.58,
+    "end": 15.93,
+    "id": "w48"
+  },
+  {
+    "text": "doing",
+    "start": 16.01,
+    "end": 16.43,
+    "id": "w49"
+  },
+  {
+    "text": "this",
+    "start": 16.43,
+    "end": 16.79,
+    "id": "w50"
+  },
+  {
+    "text": "shit",
+    "start": 16.84,
+    "end": 17.2,
+    "id": "w51"
+  },
+  {
+    "text": "since",
+    "start": 17.2,
+    "end": 17.86,
+    "id": "w52"
+  },
+  {
+    "text": "like",
+    "start": 17.86,
+    "end": 18.4,
+    "id": "w53"
+  },
+  {
+    "text": "last",
+    "start": 18.4,
+    "end": 18.85,
+    "id": "w54"
+  },
+  {
+    "text": "year,",
+    "start": 18.85,
+    "end": 19.36,
+    "id": "w55"
+  },
+  {
+    "text": "and",
+    "start": 19.44,
+    "end": 19.63,
+    "id": "w56"
+  },
+  {
+    "text": "I",
+    "start": 19.63,
+    "end": 19.69,
+    "id": "w57"
+  },
+  {
+    "text": "kept",
+    "start": 19.69,
+    "end": 19.96,
+    "id": "w58"
+  },
+  {
+    "text": "on",
+    "start": 19.96,
+    "end": 20.09,
+    "id": "w59"
+  },
+  {
+    "text": "coming",
+    "start": 20.09,
+    "end": 20.49,
+    "id": "w60"
+  },
+  {
+    "text": "back",
+    "start": 20.5,
+    "end": 20.75,
+    "id": "w61"
+  },
+  {
+    "text": "to",
+    "start": 20.82,
+    "end": 20.9,
+    "id": "w62"
+  },
+  {
+    "text": "it",
+    "start": 20.9,
+    "end": 21.1,
+    "id": "w63"
+  },
+  {
+    "text": "dan",
+    "start": 21.17,
+    "end": 21.27,
+    "id": "w64"
+  },
+  {
+    "text": "otoritas",
+    "start": 21.27,
+    "end": 21.72,
+    "id": "w65"
+  },
+  {
+    "text": "gue",
+    "start": 21.72,
+    "end": 21.89,
+    "id": "w66"
+  },
+  {
+    "text": "yang",
+    "start": 21.89,
+    "end": 22.12,
+    "id": "w67"
+  },
+  {
+    "text": "udah",
+    "start": 22.12,
+    "end": 22.35,
+    "id": "w68"
+  },
+  {
+    "text": "gue",
+    "start": 22.35,
+    "end": 22.52,
+    "id": "w69"
+  },
+  {
+    "text": "dapetin",
+    "start": 22.52,
+    "end": 22.91,
+    "id": "w70"
+  },
+  {
+    "text": "puluhan",
+    "start": 22.91,
+    "end": 23.31,
+    "id": "w71"
+  },
+  {
+    "text": "juta",
+    "start": 23.31,
+    "end": 23.6,
+    "id": "w72"
+  },
+  {
+    "text": "views,",
+    "start": 23.6,
+    "end": 24.01,
+    "id": "w73"
+  },
+  {
+    "text": "puluhan",
+    "start": 24.01,
+    "end": 24.29,
+    "id": "w74"
+  },
+  {
+    "text": "ribu",
+    "start": 24.36,
+    "end": 24.49,
+    "id": "w75"
+  },
+  {
+    "text": "dolar,",
+    "start": 24.57,
+    "end": 24.92,
+    "id": "w76"
+  },
+  {
+    "text": "dan",
+    "start": 24.92,
+    "end": 25.11,
+    "id": "w77"
+  },
+  {
+    "text": "lain-lain",
+    "start": 25.11,
+    "end": 25.7,
+    "id": "w78"
+  },
+  {
+    "text": "maybe",
+    "start": 25.78,
+    "end": 26.19,
+    "id": "w79"
+  },
+  {
+    "text": "you",
+    "start": 26.19,
+    "end": 26.49,
+    "id": "w80"
+  },
+  {
+    "text": "don't",
+    "start": 26.49,
+    "end": 26.98,
+    "id": "w81"
+  },
+  {
+    "text": "have",
+    "start": 26.98,
+    "end": 27.37,
+    "id": "w82"
+  },
+  {
+    "text": "it,",
+    "start": 27.37,
+    "end": 27.6,
+    "id": "w83"
+  },
+  {
+    "text": "gitu",
+    "start": 27.6,
+    "end": 27.67,
+    "id": "w84"
+  },
+  {
+    "text": "makanya",
+    "start": 27.67,
+    "end": 27.96,
+    "id": "w85"
+  },
+  {
+    "text": "gue",
+    "start": 27.96,
+    "end": 28.11,
+    "id": "w86"
+  },
+  {
+    "text": "bisa",
+    "start": 28.11,
+    "end": 28.32,
+    "id": "w87"
+  },
+  {
+    "text": "ngobong",
+    "start": 28.32,
+    "end": 28.67,
+    "id": "w88"
+  },
+  {
+    "text": "kaya",
+    "start": 28.67,
+    "end": 28.87,
+    "id": "w89"
+  },
+  {
+    "text": "gini",
+    "start": 28.87,
+    "end": 29.07,
+    "id": "w90"
+  },
+  {
+    "text": "karena",
+    "start": 29.07,
+    "end": 29.38,
+    "id": "w91"
+  },
+  {
+    "text": "I've",
+    "start": 29.38,
+    "end": 29.58,
+    "id": "w92"
+  },
+  {
+    "text": "done",
+    "start": 29.58,
+    "end": 29.79,
+    "id": "w93"
+  },
+  {
+    "text": "this",
+    "start": 29.79,
+    "end": 29.95,
+    "id": "w94"
+  },
+  {
+    "text": "shit,",
+    "start": 30.02,
+    "end": 30.44,
+    "id": "w95"
+  },
+  {
+    "text": "and",
+    "start": 30.44,
+    "end": 30.66,
+    "id": "w96"
+  },
+  {
+    "text": "I",
+    "start": 30.66,
+    "end": 30.73,
+    "id": "w97"
+  },
+  {
+    "text": "have",
+    "start": 30.73,
+    "end": 30.99,
+    "id": "w98"
+  },
+  {
+    "text": "the",
+    "start": 31.07,
+    "end": 31.24,
+    "id": "w99"
+  },
+  {
+    "text": "authority",
+    "start": 31.24,
+    "end": 31.89,
+    "id": "w100"
+  },
+  {
+    "text": "to",
+    "start": 31.91,
+    "end": 32.04,
+    "id": "w101"
+  },
+  {
+    "text": "talk",
+    "start": 32.04,
+    "end": 32.33,
+    "id": "w102"
+  },
+  {
+    "text": "about",
+    "start": 32.33,
+    "end": 32.7,
+    "id": "w103"
+  },
+  {
+    "text": "it",
+    "start": 32.7,
+    "end": 32.9,
+    "id": "w104"
+  },
+  {
+    "text": "cuman",
+    "start": 32.95,
+    "end": 33.15,
+    "id": "w105"
+  },
+  {
+    "text": "kalo",
+    "start": 33.15,
+    "end": 33.34,
+    "id": "w106"
+  },
+  {
+    "text": "bisa",
+    "start": 33.34,
+    "end": 33.53,
+    "id": "w107"
+  },
+  {
+    "text": "lo",
+    "start": 33.61,
+    "end": 33.65,
+    "id": "w108"
+  },
+  {
+    "text": "mukapas,",
+    "start": 33.65,
+    "end": 34.07,
+    "id": "w109"
+  },
+  {
+    "text": "silahkan",
+    "start": 34.13,
+    "end": 34.5,
+    "id": "w110"
+  },
+  {
+    "text": "aja,",
+    "start": 34.5,
+    "end": 34.82,
+    "id": "w111"
+  },
+  {
+    "text": "gue",
+    "start": 34.86,
+    "end": 35.04,
+    "id": "w112"
+  },
+  {
+    "text": "gak",
+    "start": 35.05,
+    "end": 35.25,
+    "id": "w113"
+  },
+  {
+    "text": "ada",
+    "start": 35.26,
+    "end": 35.47,
+    "id": "w114"
+  },
+  {
+    "text": "masalah",
+    "start": 35.47,
+    "end": 36,
+    "id": "w115"
+  }
+]

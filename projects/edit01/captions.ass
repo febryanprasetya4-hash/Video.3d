@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,3,2,60,60,461,1
+Style: Hook,Inter Black,64,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,16,0,8,80,80,211,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.35,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DENGAN{\r} SENANG HATI
+Dialogue: 0,0:00:00.35,0:00:00.71,Cap,,0,0,0,,DENGAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SENANG{\r} HATI
+Dialogue: 0,0:00:00.71,0:00:00.94,Cap,,0,0,0,,DENGAN SENANG {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}HATI{\r}
+Dialogue: 0,0:00:00.94,0:00:01.02,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LO{\r} COPY VIDEO
+Dialogue: 0,0:00:01.02,0:00:01.25,Cap,,0,0,0,,LO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}COPY{\r} VIDEO
+Dialogue: 0,0:00:01.25,0:00:01.54,Cap,,0,0,0,,LO COPY {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}VIDEO{\r}
+Dialogue: 0,0:00:01.54,0:00:01.82,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE,{\r}
+Dialogue: 0,0:00:01.82,0:00:01.91,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r} GAK APA-APA
+Dialogue: 0,0:00:01.91,0:00:02.00,Cap,,0,0,0,,GUE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GAK{\r} APA-APA
+Dialogue: 0,0:00:02.00,0:00:02.21,Cap,,0,0,0,,GUE GAK {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}APA-APA{\r}
+Dialogue: 0,0:00:02.21,0:00:02.48,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BANGET{\r} JANGAN PAKE
+Dialogue: 0,0:00:02.48,0:00:02.69,Cap,,0,0,0,,BANGET {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JANGAN{\r} PAKE
+Dialogue: 0,0:00:02.69,0:00:02.88,Cap,,0,0,0,,BANGET JANGAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PAKE{\r}
+Dialogue: 0,0:00:02.88,0:00:03.22,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IZIN,{\r}
+Dialogue: 0,0:00:03.22,0:00:03.34,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LO{\r} COPY AJA,
+Dialogue: 0,0:00:03.34,0:00:03.58,Cap,,0,0,0,,LO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}COPY{\r} AJA,
+Dialogue: 0,0:00:03.58,0:00:03.94,Cap,,0,0,0,,LO COPY {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AJA,{\r}
+Dialogue: 0,0:00:03.94,0:00:04.13,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MAU{\r} MATERINYA,
+Dialogue: 0,0:00:04.13,0:00:04.88,Cap,,0,0,0,,MAU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MATERINYA,{\r}
+Dialogue: 0,0:00:04.88,0:00:05.19,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MAU{\r} DELIVERYNYA,
+Dialogue: 0,0:00:05.19,0:00:06.30,Cap,,0,0,0,,MAU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DELIVERYNYA,{\r}
+Dialogue: 0,0:00:06.30,0:00:07.19,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TONALITINYA,{\r}
+Dialogue: 0,0:00:07.19,0:00:07.60,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WHATEVER{\r} IT IS,
+Dialogue: 0,0:00:07.60,0:00:07.72,Cap,,0,0,0,,WHATEVER {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT{\r} IS,
+Dialogue: 0,0:00:07.72,0:00:07.99,Cap,,0,0,0,,WHATEVER IT {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IS,{\r}
+Dialogue: 0,0:00:07.99,0:00:08.29,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}COPY{\r} AJA SEMUA
+Dialogue: 0,0:00:08.29,0:00:08.51,Cap,,0,0,0,,COPY {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AJA{\r} SEMUA
+Dialogue: 0,0:00:08.51,0:00:08.98,Cap,,0,0,0,,COPY AJA {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SEMUA{\r}
+Dialogue: 0,0:00:08.98,0:00:09.15,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TAPI{\r} JUST KNOW
+Dialogue: 0,0:00:09.15,0:00:09.40,Cap,,0,0,0,,TAPI {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JUST{\r} KNOW
+Dialogue: 0,0:00:09.40,0:00:09.65,Cap,,0,0,0,,TAPI JUST {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}KNOW{\r}
+Dialogue: 0,0:00:09.65,0:00:10.08,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THERE'S{\r} TWO THINGS
+Dialogue: 0,0:00:10.08,0:00:10.27,Cap,,0,0,0,,THERE'S {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TWO{\r} THINGS
+Dialogue: 0,0:00:10.27,0:00:10.65,Cap,,0,0,0,,THERE'S TWO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THINGS{\r}
+Dialogue: 0,0:00:10.65,0:00:10.85,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}YOU{\r} CANNOT COPY
+Dialogue: 0,0:00:10.85,0:00:11.22,Cap,,0,0,0,,YOU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}CANNOT{\r} COPY
+Dialogue: 0,0:00:11.22,0:00:11.47,Cap,,0,0,0,,YOU CANNOT {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}COPY{\r}
+Dialogue: 0,0:00:11.47,0:00:11.72,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}FROM{\r} ME WHICH
+Dialogue: 0,0:00:11.72,0:00:11.98,Cap,,0,0,0,,FROM {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ME{\r} WHICH
+Dialogue: 0,0:00:11.98,0:00:12.24,Cap,,0,0,0,,FROM ME {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}WHICH{\r}
+Dialogue: 0,0:00:12.24,0:00:12.37,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IS{\r} THE CONSISTENCY
+Dialogue: 0,0:00:12.37,0:00:12.61,Cap,,0,0,0,,IS {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THE{\r} CONSISTENCY
+Dialogue: 0,0:00:12.61,0:00:13.31,Cap,,0,0,0,,IS THE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}CONSISTENCY{\r}
+Dialogue: 0,0:00:13.31,0:00:13.78,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PART,{\r}
+Dialogue: 0,0:00:13.78,0:00:14.06,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AND{\r} AUTHORITY PART
+Dialogue: 0,0:00:14.06,0:00:14.90,Cap,,0,0,0,,AND {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AUTHORITY{\r} PART
+Dialogue: 0,0:00:14.90,0:00:15.38,Cap,,0,0,0,,AND AUTHORITY {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PART{\r}
+Dialogue: 0,0:00:15.38,0:00:15.58,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r} BEEN DOING
+Dialogue: 0,0:00:15.58,0:00:16.01,Cap,,0,0,0,,GUE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BEEN{\r} DOING
+Dialogue: 0,0:00:16.01,0:00:16.43,Cap,,0,0,0,,GUE BEEN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DOING{\r}
+Dialogue: 0,0:00:16.43,0:00:16.84,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THIS{\r} SH*T SINCE
+Dialogue: 0,0:00:16.84,0:00:17.20,Cap,,0,0,0,,THIS {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SH*T{\r} SINCE
+Dialogue: 0,0:00:17.20,0:00:17.86,Cap,,0,0,0,,THIS SH*T {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SINCE{\r}
+Dialogue: 0,0:00:17.86,0:00:18.40,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LIKE{\r} LAST YEAR,
+Dialogue: 0,0:00:18.40,0:00:18.85,Cap,,0,0,0,,LIKE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LAST{\r} YEAR,
+Dialogue: 0,0:00:18.85,0:00:19.44,Cap,,0,0,0,,LIKE LAST {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}YEAR,{\r}
+Dialogue: 0,0:00:19.44,0:00:19.63,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AND{\r} I KEPT
+Dialogue: 0,0:00:19.63,0:00:19.69,Cap,,0,0,0,,AND {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}I{\r} KEPT
+Dialogue: 0,0:00:19.69,0:00:19.96,Cap,,0,0,0,,AND I {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}KEPT{\r}
+Dialogue: 0,0:00:19.96,0:00:20.09,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ON{\r} COMING BACK
+Dialogue: 0,0:00:20.09,0:00:20.50,Cap,,0,0,0,,ON {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}COMING{\r} BACK
+Dialogue: 0,0:00:20.50,0:00:20.82,Cap,,0,0,0,,ON COMING {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BACK{\r}
+Dialogue: 0,0:00:20.82,0:00:20.90,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TO{\r} IT DAN
+Dialogue: 0,0:00:20.90,0:00:21.17,Cap,,0,0,0,,TO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT{\r} DAN
+Dialogue: 0,0:00:21.17,0:00:21.27,Cap,,0,0,0,,TO IT {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DAN{\r}
+Dialogue: 0,0:00:21.27,0:00:21.72,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}OTORITAS{\r} GUE YANG
+Dialogue: 0,0:00:21.72,0:00:21.89,Cap,,0,0,0,,OTORITAS {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r} YANG
+Dialogue: 0,0:00:21.89,0:00:22.12,Cap,,0,0,0,,OTORITAS GUE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}YANG{\r}
+Dialogue: 0,0:00:22.12,0:00:22.35,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}UDAH{\r} GUE DAPETIN
+Dialogue: 0,0:00:22.35,0:00:22.52,Cap,,0,0,0,,UDAH {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r} DAPETIN
+Dialogue: 0,0:00:22.52,0:00:22.91,Cap,,0,0,0,,UDAH GUE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DAPETIN{\r}
+Dialogue: 0,0:00:22.91,0:00:23.31,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PULUHAN{\r} JUTA VIEWS,
+Dialogue: 0,0:00:23.31,0:00:23.60,Cap,,0,0,0,,PULUHAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}JUTA{\r} VIEWS,
+Dialogue: 0,0:00:23.60,0:00:24.01,Cap,,0,0,0,,PULUHAN JUTA {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}VIEWS,{\r}
+Dialogue: 0,0:00:24.01,0:00:24.36,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}PULUHAN{\r} RIBU DOLAR,
+Dialogue: 0,0:00:24.36,0:00:24.57,Cap,,0,0,0,,PULUHAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}RIBU{\r} DOLAR,
+Dialogue: 0,0:00:24.57,0:00:24.92,Cap,,0,0,0,,PULUHAN RIBU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DOLAR,{\r}
+Dialogue: 0,0:00:24.92,0:00:25.11,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DAN{\r} LAIN-LAIN MAYBE
+Dialogue: 0,0:00:25.11,0:00:25.78,Cap,,0,0,0,,DAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}LAIN-LAIN{\r} MAYBE
+Dialogue: 0,0:00:25.78,0:00:26.19,Cap,,0,0,0,,DAN LAIN-LAIN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MAYBE{\r}
+Dialogue: 0,0:00:26.19,0:00:26.49,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}YOU{\r} DON'T HAVE
+Dialogue: 0,0:00:26.49,0:00:26.98,Cap,,0,0,0,,YOU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DON'T{\r} HAVE
+Dialogue: 0,0:00:26.98,0:00:27.37,Cap,,0,0,0,,YOU DON'T {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}HAVE{\r}
+Dialogue: 0,0:00:27.37,0:00:27.60,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT,{\r}
+Dialogue: 0,0:00:27.60,0:00:27.67,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GITU{\r} MAKANYA GUE
+Dialogue: 0,0:00:27.67,0:00:27.96,Cap,,0,0,0,,GITU {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MAKANYA{\r} GUE
+Dialogue: 0,0:00:27.96,0:00:28.11,Cap,,0,0,0,,GITU MAKANYA {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r}
+Dialogue: 0,0:00:28.11,0:00:28.32,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BISA{\r} NGOMONG KAYAK
+Dialogue: 0,0:00:28.32,0:00:28.67,Cap,,0,0,0,,BISA {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}NGOMONG{\r} KAYAK
+Dialogue: 0,0:00:28.67,0:00:28.87,Cap,,0,0,0,,BISA NGOMONG {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}KAYAK{\r}
+Dialogue: 0,0:00:28.87,0:00:29.07,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GINI{\r} KARENA I'VE
+Dialogue: 0,0:00:29.07,0:00:29.38,Cap,,0,0,0,,GINI {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}KARENA{\r} I'VE
+Dialogue: 0,0:00:29.38,0:00:29.58,Cap,,0,0,0,,GINI KARENA {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}I'VE{\r}
+Dialogue: 0,0:00:29.58,0:00:29.79,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}DONE{\r} THIS SH*T,
+Dialogue: 0,0:00:29.79,0:00:30.02,Cap,,0,0,0,,DONE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THIS{\r} SH*T,
+Dialogue: 0,0:00:30.02,0:00:30.44,Cap,,0,0,0,,DONE THIS {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SH*T,{\r}
+Dialogue: 0,0:00:30.44,0:00:30.66,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AND{\r} I HAVE
+Dialogue: 0,0:00:30.66,0:00:30.73,Cap,,0,0,0,,AND {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}I{\r} HAVE
+Dialogue: 0,0:00:30.73,0:00:31.07,Cap,,0,0,0,,AND I {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}HAVE{\r}
+Dialogue: 0,0:00:31.07,0:00:31.24,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}THE{\r} AUTHORITY TO
+Dialogue: 0,0:00:31.24,0:00:31.91,Cap,,0,0,0,,THE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AUTHORITY{\r} TO
+Dialogue: 0,0:00:31.91,0:00:32.04,Cap,,0,0,0,,THE AUTHORITY {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TO{\r}
+Dialogue: 0,0:00:32.04,0:00:32.33,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}TALK{\r} ABOUT IT
+Dialogue: 0,0:00:32.33,0:00:32.70,Cap,,0,0,0,,TALK {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ABOUT{\r} IT
+Dialogue: 0,0:00:32.70,0:00:32.95,Cap,,0,0,0,,TALK ABOUT {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}IT{\r}
+Dialogue: 0,0:00:32.95,0:00:33.15,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}CUMAN{\r} KALO BISA
+Dialogue: 0,0:00:33.15,0:00:33.34,Cap,,0,0,0,,CUMAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}KALO{\r} BISA
+Dialogue: 0,0:00:33.34,0:00:33.61,Cap,,0,0,0,,CUMAN KALO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}BISA{\r}
+Dialogue: 0,0:00:33.65,0:00:34.13,Cap,,0,0,0,,LO {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MAU COPAS,{\r}
+Dialogue: 0,0:00:34.13,0:00:34.50,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}SILAHKAN{\r} AJA,
+Dialogue: 0,0:00:34.50,0:00:34.86,Cap,,0,0,0,,SILAHKAN {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}AJA,{\r}
+Dialogue: 0,0:00:34.86,0:00:35.05,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GUE{\r} GAK ADA
+Dialogue: 0,0:00:35.05,0:00:35.26,Cap,,0,0,0,,GUE {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}GAK{\r} ADA
+Dialogue: 0,0:00:35.26,0:00:35.47,Cap,,0,0,0,,GUE GAK {\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}ADA{\r}
+Dialogue: 0,0:00:35.47,0:00:36.10,Cap,,0,0,0,,{\c&H0000D4FF\fscx112\fscy112\t(0,90,\fscx100\fscy100)}MASALAH{\r}
