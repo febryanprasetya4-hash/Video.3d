@@ -1,0 +1,702 @@
+[
+ {
+  "file": "transisi/whoosh-cepat-01.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-cepat-01",
+  "durasi": 2.04,
+  "deskripsi": "Fast airy whoosh, short swish passing left to right"
+ },
+ {
+  "file": "transisi/whoosh-berat.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-berat",
+  "durasi": 4.05,
+  "deskripsi": "Deep heavy whoosh, low rumbling air movement passing by"
+ },
+ {
+  "file": "transisi/whoosh-tipis.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-tipis",
+  "durasi": 1.04,
+  "deskripsi": "Thin light whoosh, quick high-pitched air swish"
+ },
+ {
+  "file": "transisi/swoosh-ganda.mp3",
+  "kategori": "transisi",
+  "nama": "swoosh-ganda",
+  "durasi": 3.03,
+  "deskripsi": "Two quick swooshes in a row, snappy and clean"
+ },
+ {
+  "file": "transisi/swish-kain.mp3",
+  "kategori": "transisi",
+  "nama": "swish-kain",
+  "durasi": 2.04,
+  "deskripsi": "Fabric swish, cloth snapped quickly through the air"
+ },
+ {
+  "file": "transisi/whoosh-reverse.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-reverse",
+  "durasi": 2.04,
+  "deskripsi": "Reverse whoosh building up and stopping abruptly"
+ },
+ {
+  "file": "transisi/reverse-cymbal.mp3",
+  "kategori": "transisi",
+  "nama": "reverse-cymbal",
+  "durasi": 3.03,
+  "deskripsi": "Reverse cymbal swell rising into a sudden cut"
+ },
+ {
+  "file": "transisi/transisi-glitch.mp3",
+  "kategori": "transisi",
+  "nama": "transisi-glitch",
+  "durasi": 3.03,
+  "deskripsi": "Digital glitch transition, stuttering electronic burst"
+ },
+ {
+  "file": "transisi/tape-stop.mp3",
+  "kategori": "transisi",
+  "nama": "tape-stop",
+  "durasi": 3.03,
+  "deskripsi": "Tape stop effect, music slowing down and pitching down to silence"
+ },
+ {
+  "file": "transisi/swipe-kertas.mp3",
+  "kategori": "transisi",
+  "nama": "swipe-kertas",
+  "durasi": 2.04,
+  "deskripsi": "Paper swipe, quick slide of a sheet across a table"
+ },
+ {
+  "file": "transisi/whoosh-api.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-api",
+  "durasi": 3.03,
+  "deskripsi": "Fire whoosh, burst of flame igniting and roaring briefly"
+ },
+ {
+  "file": "transisi/whoosh-angin.mp3",
+  "kategori": "transisi",
+  "nama": "whoosh-angin",
+  "durasi": 3.03,
+  "deskripsi": "Wind gust whoosh, short burst of strong wind"
+ },
+ {
+  "file": "transisi/zoom-in.mp3",
+  "kategori": "transisi",
+  "nama": "zoom-in",
+  "durasi": 3.03,
+  "deskripsi": "Zoom in transition, rising pitched whoosh accelerating toward the listener"
+ },
+ {
+  "file": "transisi/zoom-out.mp3",
+  "kategori": "transisi",
+  "nama": "zoom-out",
+  "durasi": 3.03,
+  "deskripsi": "Zoom out transition, falling pitched whoosh moving away"
+ },
+ {
+  "file": "transisi/transisi-bass-drop.mp3",
+  "kategori": "transisi",
+  "nama": "transisi-bass-drop",
+  "durasi": 3.03,
+  "deskripsi": "Whoosh ending in a deep sub bass drop impact"
+ },
+ {
+  "file": "ui/pop-kecil.mp3",
+  "kategori": "ui",
+  "nama": "pop-kecil",
+  "durasi": 0.52,
+  "deskripsi": "Soft bubble pop, short and cute"
+ },
+ {
+  "file": "ui/pop-renyah.mp3",
+  "kategori": "ui",
+  "nama": "pop-renyah",
+  "durasi": 0.52,
+  "deskripsi": "Crisp mouth pop, clean bright transient"
+ },
+ {
+  "file": "ui/klik-tombol.mp3",
+  "kategori": "ui",
+  "nama": "klik-tombol",
+  "durasi": 0.52,
+  "deskripsi": "Clean UI button click, short plastic tap"
+ },
+ {
+  "file": "ui/klik-mouse.mp3",
+  "kategori": "ui",
+  "nama": "klik-mouse",
+  "durasi": 0.52,
+  "deskripsi": "Computer mouse click, close-mic"
+ },
+ {
+  "file": "ui/notifikasi-ding.mp3",
+  "kategori": "ui",
+  "nama": "notifikasi-ding",
+  "durasi": 2.04,
+  "deskripsi": "Bright notification ding, single clean bell tone"
+ },
+ {
+  "file": "ui/notifikasi-chat.mp3",
+  "kategori": "ui",
+  "nama": "notifikasi-chat",
+  "durasi": 2.04,
+  "deskripsi": "Friendly chat message notification, two-note soft chime"
+ },
+ {
+  "file": "ui/sukses-chime.mp3",
+  "kategori": "ui",
+  "nama": "sukses-chime",
+  "durasi": 3.03,
+  "deskripsi": "Success chime, short ascending three-note bright melody"
+ },
+ {
+  "file": "ui/error-buzz.mp3",
+  "kategori": "ui",
+  "nama": "error-buzz",
+  "durasi": 1.04,
+  "deskripsi": "Error buzz, short low digital denied sound"
+ },
+ {
+  "file": "ui/swipe-layar.mp3",
+  "kategori": "ui",
+  "nama": "swipe-layar",
+  "durasi": 1.04,
+  "deskripsi": "Phone screen swipe, soft quick swish"
+ },
+ {
+  "file": "ui/ketik-keyboard.mp3",
+  "kategori": "ui",
+  "nama": "ketik-keyboard",
+  "durasi": 3.03,
+  "deskripsi": "Typing on a mechanical keyboard, fast clacky keystrokes, close-mic"
+ },
+ {
+  "file": "ui/shutter-kamera.mp3",
+  "kategori": "ui",
+  "nama": "shutter-kamera",
+  "durasi": 0.52,
+  "deskripsi": "Camera shutter click, DSLR single shot"
+ },
+ {
+  "file": "ui/kasir-cha-ching.mp3",
+  "kategori": "ui",
+  "nama": "kasir-cha-ching",
+  "durasi": 2.04,
+  "deskripsi": "Cash register cha-ching with coins"
+ },
+ {
+  "file": "ui/toggle-switch.mp3",
+  "kategori": "ui",
+  "nama": "toggle-switch",
+  "durasi": 0.52,
+  "deskripsi": "Small toggle switch flipping on, crisp click"
+ },
+ {
+  "file": "ui/hp-getar.mp3",
+  "kategori": "ui",
+  "nama": "hp-getar",
+  "durasi": 2.04,
+  "deskripsi": "Smartphone vibrating on a wooden table, two short buzzes"
+ },
+ {
+  "file": "ui/tap-layar.mp3",
+  "kategori": "ui",
+  "nama": "tap-layar",
+  "durasi": 0.52,
+  "deskripsi": "Soft finger tap on a glass touchscreen"
+ },
+ {
+  "file": "impact/cinematic-hit.mp3",
+  "kategori": "impact",
+  "nama": "cinematic-hit",
+  "durasi": 3.03,
+  "deskripsi": "Cinematic impact hit, huge deep boom with long tail"
+ },
+ {
+  "file": "impact/bass-drop.mp3",
+  "kategori": "impact",
+  "nama": "bass-drop",
+  "durasi": 3.03,
+  "deskripsi": "Deep sub bass drop, booming low frequency hit"
+ },
+ {
+  "file": "impact/pukulan.mp3",
+  "kategori": "impact",
+  "nama": "pukulan",
+  "durasi": 2.04,
+  "deskripsi": "Punch impact, heavy body hit, close-mic"
+ },
+ {
+  "file": "impact/thud-berat.mp3",
+  "kategori": "impact",
+  "nama": "thud-berat",
+  "durasi": 2.04,
+  "deskripsi": "Heavy soft thud, sack dropped on wooden floor"
+ },
+ {
+  "file": "impact/logam-clang.mp3",
+  "kategori": "impact",
+  "nama": "logam-clang",
+  "durasi": 3.03,
+  "deskripsi": "Metal clang, steel pipe hitting a metal surface, ringing"
+ },
+ {
+  "file": "impact/boom-dalam.mp3",
+  "kategori": "impact",
+  "nama": "boom-dalam",
+  "durasi": 3.03,
+  "deskripsi": "Deep distant explosion boom, rumbling"
+ },
+ {
+  "file": "impact/kick-drum.mp3",
+  "kategori": "impact",
+  "nama": "kick-drum",
+  "durasi": 1.04,
+  "deskripsi": "Punchy kick drum hit, single dry beat"
+ },
+ {
+  "file": "impact/pintu-banting.mp3",
+  "kategori": "impact",
+  "nama": "pintu-banting",
+  "durasi": 2.04,
+  "deskripsi": "Heavy wooden door slamming shut, deep resonant thud"
+ },
+ {
+  "file": "impact/braam.mp3",
+  "kategori": "impact",
+  "nama": "braam",
+  "durasi": 4.05,
+  "deskripsi": "Cinematic braam, massive distorted brass horn blast"
+ },
+ {
+  "file": "impact/hit-glitch.mp3",
+  "kategori": "impact",
+  "nama": "hit-glitch",
+  "durasi": 2.04,
+  "deskripsi": "Glitchy digital impact hit, distorted electronic stab"
+ },
+ {
+  "file": "ketegangan/riser-pendek.mp3",
+  "kategori": "ketegangan",
+  "nama": "riser-pendek",
+  "durasi": 3.03,
+  "deskripsi": "Short tension riser, rising synth noise building quickly"
+ },
+ {
+  "file": "ketegangan/riser-panjang.mp3",
+  "kategori": "ketegangan",
+  "nama": "riser-panjang",
+  "durasi": 8.05,
+  "deskripsi": "Long cinematic riser building tension, rising pitch and intensity"
+ },
+ {
+  "file": "ketegangan/drone-tegang.mp3",
+  "kategori": "ketegangan",
+  "nama": "drone-tegang",
+  "durasi": 8.05,
+  "deskripsi": "Dark tension drone, low ominous sustained hum"
+ },
+ {
+  "file": "ketegangan/detak-jantung.mp3",
+  "kategori": "ketegangan",
+  "nama": "detak-jantung",
+  "durasi": 5.04,
+  "deskripsi": "Heartbeat, slow steady thumping, close and deep"
+ },
+ {
+  "file": "ketegangan/jam-berdetak.mp3",
+  "kategori": "ketegangan",
+  "nama": "jam-berdetak",
+  "durasi": 5.04,
+  "deskripsi": "Clock ticking, steady mechanical tick tock"
+ },
+ {
+  "file": "ketegangan/sting-suspense.mp3",
+  "kategori": "ketegangan",
+  "nama": "sting-suspense",
+  "durasi": 3.03,
+  "deskripsi": "Suspense sting, sharp dissonant orchestral hit"
+ },
+ {
+  "file": "ketegangan/snare-roll-buildup.mp3",
+  "kategori": "ketegangan",
+  "nama": "snare-roll-buildup",
+  "durasi": 4.05,
+  "deskripsi": "Snare drum roll building up faster and louder"
+ },
+ {
+  "file": "ketegangan/nada-naik.mp3",
+  "kategori": "ketegangan",
+  "nama": "nada-naik",
+  "durasi": 3.03,
+  "deskripsi": "Rising sine tone sweep, clean and tense"
+ },
+ {
+  "file": "komedi/boing-kartun.mp3",
+  "kategori": "komedi",
+  "nama": "boing-kartun",
+  "durasi": 2.04,
+  "deskripsi": "Cartoon spring boing, bouncy wobble"
+ },
+ {
+  "file": "komedi/suling-naik.mp3",
+  "kategori": "komedi",
+  "nama": "suling-naik",
+  "durasi": 2.04,
+  "deskripsi": "Slide whistle going up, comedic"
+ },
+ {
+  "file": "komedi/suling-turun.mp3",
+  "kategori": "komedi",
+  "nama": "suling-turun",
+  "durasi": 2.04,
+  "deskripsi": "Slide whistle going down, comedic fall"
+ },
+ {
+  "file": "komedi/record-scratch.mp3",
+  "kategori": "komedi",
+  "nama": "record-scratch",
+  "durasi": 1.52,
+  "deskripsi": "Vinyl record scratch, abrupt stop"
+ },
+ {
+  "file": "komedi/jangkrik-hening.mp3",
+  "kategori": "komedi",
+  "nama": "jangkrik-hening",
+  "durasi": 4.05,
+  "deskripsi": "Awkward silence crickets chirping at night"
+ },
+ {
+  "file": "komedi/rimshot.mp3",
+  "kategori": "komedi",
+  "nama": "rimshot",
+  "durasi": 2.04,
+  "deskripsi": "Drum rimshot ba-dum-tss joke punchline"
+ },
+ {
+  "file": "komedi/trombone-sedih.mp3",
+  "kategori": "komedi",
+  "nama": "trombone-sedih",
+  "durasi": 3.03,
+  "deskripsi": "Sad trombone wah wah wah fail"
+ },
+ {
+  "file": "komedi/penonton-ketawa.mp3",
+  "kategori": "komedi",
+  "nama": "penonton-ketawa",
+  "durasi": 4.05,
+  "deskripsi": "Small audience laughing heartily"
+ },
+ {
+  "file": "komedi/tepuk-tangan.mp3",
+  "kategori": "komedi",
+  "nama": "tepuk-tangan",
+  "durasi": 4.05,
+  "deskripsi": "Audience applause, enthusiastic clapping"
+ },
+ {
+  "file": "komedi/pegas-kartun.mp3",
+  "kategori": "komedi",
+  "nama": "pegas-kartun",
+  "durasi": 2.04,
+  "deskripsi": "Cartoon spring wobble, comedic twang"
+ },
+ {
+  "file": "komedi/klakson-sepeda.mp3",
+  "kategori": "komedi",
+  "nama": "klakson-sepeda",
+  "durasi": 2.04,
+  "deskripsi": "Bicycle bulb horn honk, comedic squeeze"
+ },
+ {
+  "file": "komedi/tiupan-gagal.mp3",
+  "kategori": "komedi",
+  "nama": "tiupan-gagal",
+  "durasi": 2.04,
+  "deskripsi": "Party horn deflating, sad fizzle"
+ },
+ {
+  "file": "teks/mesin-tik.mp3",
+  "kategori": "teks",
+  "nama": "mesin-tik",
+  "durasi": 3.03,
+  "deskripsi": "Old typewriter typing, mechanical keys and carriage bell"
+ },
+ {
+  "file": "teks/teks-pop.mp3",
+  "kategori": "teks",
+  "nama": "teks-pop",
+  "durasi": 0.52,
+  "deskripsi": "Short soft pop for text appearing on screen"
+ },
+ {
+  "file": "teks/ding-huruf.mp3",
+  "kategori": "teks",
+  "nama": "ding-huruf",
+  "durasi": 0.52,
+  "deskripsi": "Tiny bright ding, single soft bell tap"
+ },
+ {
+  "file": "teks/sparkle-ajaib.mp3",
+  "kategori": "teks",
+  "nama": "sparkle-ajaib",
+  "durasi": 2.04,
+  "deskripsi": "Magical sparkle shimmer, twinkling chimes"
+ },
+ {
+  "file": "teks/shimmer.mp3",
+  "kategori": "teks",
+  "nama": "shimmer",
+  "durasi": 4.05,
+  "deskripsi": "Soft shimmer swell, airy glittering tone"
+ },
+ {
+  "file": "teks/whoosh-teks-masuk.mp3",
+  "kategori": "teks",
+  "nama": "whoosh-teks-masuk",
+  "durasi": 1.52,
+  "deskripsi": "Very short soft whoosh for text sliding in"
+ },
+ {
+  "file": "teks/glitch-digital.mp3",
+  "kategori": "teks",
+  "nama": "glitch-digital",
+  "durasi": 1.04,
+  "deskripsi": "Short digital glitch, data corruption noise"
+ },
+ {
+  "file": "teks/beep-scanner.mp3",
+  "kategori": "teks",
+  "nama": "beep-scanner",
+  "durasi": 0.52,
+  "deskripsi": "Barcode scanner beep, single electronic tone"
+ },
+ {
+  "file": "alam/hujan-ringan.mp3",
+  "kategori": "alam",
+  "nama": "hujan-ringan",
+  "durasi": 10.03,
+  "deskripsi": "Light rain falling, gentle steady ambience"
+ },
+ {
+  "file": "alam/petir.mp3",
+  "kategori": "alam",
+  "nama": "petir",
+  "durasi": 5.04,
+  "deskripsi": "Thunder clap followed by long rolling rumble"
+ },
+ {
+  "file": "alam/angin.mp3",
+  "kategori": "alam",
+  "nama": "angin",
+  "durasi": 10.03,
+  "deskripsi": "Wind blowing steadily, outdoor ambience"
+ },
+ {
+  "file": "alam/burung-pagi.mp3",
+  "kategori": "alam",
+  "nama": "burung-pagi",
+  "durasi": 10.03,
+  "deskripsi": "Birds chirping in the morning, peaceful countryside"
+ },
+ {
+  "file": "alam/ombak-pantai.mp3",
+  "kategori": "alam",
+  "nama": "ombak-pantai",
+  "durasi": 10.03,
+  "deskripsi": "Ocean waves crashing gently on a sandy beach"
+ },
+ {
+  "file": "alam/malam-jangkrik.mp3",
+  "kategori": "alam",
+  "nama": "malam-jangkrik",
+  "durasi": 10.03,
+  "deskripsi": "Night ambience with crickets and distant insects"
+ },
+ {
+  "file": "alam/api-unggun.mp3",
+  "kategori": "alam",
+  "nama": "api-unggun",
+  "durasi": 10.03,
+  "deskripsi": "Crackling campfire, close-mic, occasional pop"
+ },
+ {
+  "file": "alam/lalu-lintas-kota.mp3",
+  "kategori": "alam",
+  "nama": "lalu-lintas-kota",
+  "durasi": 10.03,
+  "deskripsi": "Busy city traffic ambience, cars passing and distant horns"
+ },
+ {
+  "file": "alam/suasana-kafe.mp3",
+  "kategori": "alam",
+  "nama": "suasana-kafe",
+  "durasi": 10.03,
+  "deskripsi": "Busy cafe ambience, people chatting softly, cups clinking"
+ },
+ {
+  "file": "alam/hutan.mp3",
+  "kategori": "alam",
+  "nama": "hutan",
+  "durasi": 10.03,
+  "deskripsi": "Forest ambience, leaves rustling and distant birds"
+ },
+ {
+  "file": "manusia/sorakan-penonton.mp3",
+  "kategori": "manusia",
+  "nama": "sorakan-penonton",
+  "durasi": 5.04,
+  "deskripsi": "Big stadium crowd cheering loudly"
+ },
+ {
+  "file": "manusia/kaget-terkesiap.mp3",
+  "kategori": "manusia",
+  "nama": "kaget-terkesiap",
+  "durasi": 2.04,
+  "deskripsi": "Person gasping in surprise, short sharp inhale"
+ },
+ {
+  "file": "manusia/penonton-wow.mp3",
+  "kategori": "manusia",
+  "nama": "penonton-wow",
+  "durasi": 3.03,
+  "deskripsi": "Small crowd saying ooh in amazement"
+ },
+ {
+  "file": "manusia/langkah-kaki.mp3",
+  "kategori": "manusia",
+  "nama": "langkah-kaki",
+  "durasi": 4.05,
+  "deskripsi": "Footsteps walking on a wooden floor, steady pace"
+ },
+ {
+  "file": "manusia/ketuk-pintu.mp3",
+  "kategori": "manusia",
+  "nama": "ketuk-pintu",
+  "durasi": 3.03,
+  "deskripsi": "Knocking on a wooden door, three firm knocks"
+ },
+ {
+  "file": "manusia/pintu-berderit.mp3",
+  "kategori": "manusia",
+  "nama": "pintu-berderit",
+  "durasi": 3.03,
+  "deskripsi": "Old wooden door creaking open slowly"
+ },
+ {
+  "file": "manusia/napas-ngos-ngosan.mp3",
+  "kategori": "manusia",
+  "nama": "napas-ngos-ngosan",
+  "durasi": 4.05,
+  "deskripsi": "Heavy breathing after running, panting"
+ },
+ {
+  "file": "manusia/tepuk-kecil.mp3",
+  "kategori": "manusia",
+  "nama": "tepuk-kecil",
+  "durasi": 3.03,
+  "deskripsi": "Small group of people clapping politely"
+ },
+ {
+  "file": "objek/koin-jatuh.mp3",
+  "kategori": "objek",
+  "nama": "koin-jatuh",
+  "durasi": 3.03,
+  "deskripsi": "Single coin dropping and spinning on a table"
+ },
+ {
+  "file": "objek/hitung-uang.mp3",
+  "kategori": "objek",
+  "nama": "hitung-uang",
+  "durasi": 3.03,
+  "deskripsi": "Counting paper money, bills flicking quickly"
+ },
+ {
+  "file": "objek/kertas-diremas.mp3",
+  "kategori": "objek",
+  "nama": "kertas-diremas",
+  "durasi": 2.04,
+  "deskripsi": "Paper being crumpled into a ball"
+ },
+ {
+  "file": "objek/balik-halaman.mp3",
+  "kategori": "objek",
+  "nama": "balik-halaman",
+  "durasi": 3.03,
+  "deskripsi": "Book page turning, crisp paper flip"
+ },
+ {
+  "file": "objek/resleting.mp3",
+  "kategori": "objek",
+  "nama": "resleting",
+  "durasi": 2.04,
+  "deskripsi": "Zipper being pulled open quickly"
+ },
+ {
+  "file": "objek/gelas-bersulang.mp3",
+  "kategori": "objek",
+  "nama": "gelas-bersulang",
+  "durasi": 2.04,
+  "deskripsi": "Two glasses clinking together in a toast"
+ },
+ {
+  "file": "objek/flash-kamera.mp3",
+  "kategori": "objek",
+  "nama": "flash-kamera",
+  "durasi": 2.04,
+  "deskripsi": "Old camera flash charging up with a high whine, then firing"
+ },
+ {
+  "file": "objek/nada-dering.mp3",
+  "kategori": "objek",
+  "nama": "nada-dering",
+  "durasi": 4.05,
+  "deskripsi": "Generic modern phone ringtone, simple marimba melody"
+ },
+ {
+  "file": "scifi/laser.mp3",
+  "kategori": "scifi",
+  "nama": "laser",
+  "durasi": 1.04,
+  "deskripsi": "Sci-fi laser blast, short zap"
+ },
+ {
+  "file": "scifi/power-up.mp3",
+  "kategori": "scifi",
+  "nama": "power-up",
+  "durasi": 2.04,
+  "deskripsi": "Sci-fi power up, rising electronic charge"
+ },
+ {
+  "file": "scifi/power-down.mp3",
+  "kategori": "scifi",
+  "nama": "power-down",
+  "durasi": 2.04,
+  "deskripsi": "Sci-fi power down, descending electronic whine fading out"
+ },
+ {
+  "file": "scifi/robot-beep.mp3",
+  "kategori": "scifi",
+  "nama": "robot-beep",
+  "durasi": 2.04,
+  "deskripsi": "Cute robot beeping and chirping"
+ },
+ {
+  "file": "scifi/teleport.mp3",
+  "kategori": "scifi",
+  "nama": "teleport",
+  "durasi": 2.04,
+  "deskripsi": "Sci-fi teleport, shimmering whoosh with electronic sparkle"
+ },
+ {
+  "file": "scifi/hologram.mp3",
+  "kategori": "scifi",
+  "nama": "hologram",
+  "durasi": 3.03,
+  "deskripsi": "Hologram activating, soft digital hum and flicker"
+ }
+]

@@ -1,0 +1,101 @@
+# kategori	nama-file	durasi(detik, kosong=otomatis)	prompt (English, dikirim ke ElevenLabs)
+transisi	whoosh-cepat-01		Fast airy whoosh, short swish passing left to right
+transisi	whoosh-berat		Deep heavy whoosh, low rumbling air movement passing by
+transisi	whoosh-tipis		Thin light whoosh, quick high-pitched air swish
+transisi	swoosh-ganda		Two quick swooshes in a row, snappy and clean
+transisi	swish-kain		Fabric swish, cloth snapped quickly through the air
+transisi	whoosh-reverse	2	Reverse whoosh building up and stopping abruptly
+transisi	reverse-cymbal	3	Reverse cymbal swell rising into a sudden cut
+transisi	transisi-glitch		Digital glitch transition, stuttering electronic burst
+transisi	tape-stop		Tape stop effect, music slowing down and pitching down to silence
+transisi	swipe-kertas		Paper swipe, quick slide of a sheet across a table
+transisi	whoosh-api		Fire whoosh, burst of flame igniting and roaring briefly
+transisi	whoosh-angin		Wind gust whoosh, short burst of strong wind
+transisi	zoom-in		Zoom in transition, rising pitched whoosh accelerating toward the listener
+transisi	zoom-out		Zoom out transition, falling pitched whoosh moving away
+transisi	transisi-bass-drop	3	Whoosh ending in a deep sub bass drop impact
+ui	pop-kecil		Soft bubble pop, short and cute
+ui	pop-renyah		Crisp mouth pop, clean bright transient
+ui	klik-tombol		Clean UI button click, short plastic tap
+ui	klik-mouse		Computer mouse click, close-mic
+ui	notifikasi-ding		Bright notification ding, single clean bell tone
+ui	notifikasi-chat		Friendly chat message notification, two-note soft chime
+ui	sukses-chime		Success chime, short ascending three-note bright melody
+ui	error-buzz		Error buzz, short low digital denied sound
+ui	swipe-layar		Phone screen swipe, soft quick swish
+ui	ketik-keyboard	3	Typing on a mechanical keyboard, fast clacky keystrokes, close-mic
+ui	shutter-kamera		Camera shutter click, DSLR single shot
+ui	kasir-cha-ching		Cash register cha-ching with coins
+ui	toggle-switch		Small toggle switch flipping on, crisp click
+ui	hp-getar	2	Smartphone vibrating on a wooden table, two short buzzes
+ui	tap-layar		Soft finger tap on a glass touchscreen
+impact	cinematic-hit	3	Cinematic impact hit, huge deep boom with long tail
+impact	bass-drop	3	Deep sub bass drop, booming low frequency hit
+impact	pukulan		Punch impact, heavy body hit, close-mic
+impact	thud-berat		Heavy soft thud, sack dropped on wooden floor
+impact	logam-clang		Metal clang, steel pipe hitting a metal surface, ringing
+impact	boom-dalam	3	Deep distant explosion boom, rumbling
+impact	kick-drum		Punchy kick drum hit, single dry beat
+impact	pintu-banting		Heavy wooden door slamming shut, deep resonant thud
+impact	braam	4	Cinematic braam, massive distorted brass horn blast
+impact	hit-glitch		Glitchy digital impact hit, distorted electronic stab
+ketegangan	riser-pendek	3	Short tension riser, rising synth noise building quickly
+ketegangan	riser-panjang	8	Long cinematic riser building tension, rising pitch and intensity
+ketegangan	drone-tegang	8	Dark tension drone, low ominous sustained hum
+ketegangan	detak-jantung	5	Heartbeat, slow steady thumping, close and deep
+ketegangan	jam-berdetak	5	Clock ticking, steady mechanical tick tock
+ketegangan	sting-suspense	3	Suspense sting, sharp dissonant orchestral hit
+ketegangan	snare-roll-buildup	4	Snare drum roll building up faster and louder
+ketegangan	nada-naik	3	Rising sine tone sweep, clean and tense
+komedi	boing-kartun		Cartoon spring boing, bouncy wobble
+komedi	suling-naik		Slide whistle going up, comedic
+komedi	suling-turun		Slide whistle going down, comedic fall
+komedi	record-scratch		Vinyl record scratch, abrupt stop
+komedi	jangkrik-hening	4	Awkward silence crickets chirping at night
+komedi	rimshot	2	Drum rimshot ba-dum-tss joke punchline
+komedi	trombone-sedih	3	Sad trombone wah wah wah fail
+komedi	penonton-ketawa	4	Small audience laughing heartily
+komedi	tepuk-tangan	4	Audience applause, enthusiastic clapping
+komedi	pegas-kartun		Cartoon spring wobble, comedic twang
+komedi	klakson-sepeda		Bicycle bulb horn honk, comedic squeeze
+komedi	tiupan-gagal	2	Party horn deflating, sad fizzle
+teks	mesin-tik	3	Old typewriter typing, mechanical keys and carriage bell
+teks	teks-pop		Short soft pop for text appearing on screen
+teks	ding-huruf		Tiny bright ding, single soft bell tap
+teks	sparkle-ajaib	2	Magical sparkle shimmer, twinkling chimes
+teks	shimmer		Soft shimmer swell, airy glittering tone
+teks	whoosh-teks-masuk		Very short soft whoosh for text sliding in
+teks	glitch-digital		Short digital glitch, data corruption noise
+teks	beep-scanner		Barcode scanner beep, single electronic tone
+alam	hujan-ringan	10	Light rain falling, gentle steady ambience
+alam	petir	5	Thunder clap followed by long rolling rumble
+alam	angin	10	Wind blowing steadily, outdoor ambience
+alam	burung-pagi	10	Birds chirping in the morning, peaceful countryside
+alam	ombak-pantai	10	Ocean waves crashing gently on a sandy beach
+alam	malam-jangkrik	10	Night ambience with crickets and distant insects
+alam	api-unggun	10	Crackling campfire, close-mic, occasional pop
+alam	lalu-lintas-kota	10	Busy city traffic ambience, cars passing and distant horns
+alam	suasana-kafe	10	Busy cafe ambience, people chatting softly, cups clinking
+alam	hutan	10	Forest ambience, leaves rustling and distant birds
+manusia	sorakan-penonton	5	Big stadium crowd cheering loudly
+manusia	kaget-terkesiap		Person gasping in surprise, short sharp inhale
+manusia	penonton-wow	3	Small crowd saying ooh in amazement
+manusia	langkah-kaki	4	Footsteps walking on a wooden floor, steady pace
+manusia	ketuk-pintu		Knocking on a wooden door, three firm knocks
+manusia	pintu-berderit	3	Old wooden door creaking open slowly
+manusia	napas-ngos-ngosan	4	Heavy breathing after running, panting
+manusia	tepuk-kecil	3	Small group of people clapping politely
+objek	koin-jatuh		Single coin dropping and spinning on a table
+objek	hitung-uang	3	Counting paper money, bills flicking quickly
+objek	kertas-diremas	2	Paper being crumpled into a ball
+objek	balik-halaman		Book page turning, crisp paper flip
+objek	resleting	2	Zipper being pulled open quickly
+objek	gelas-bersulang		Two glasses clinking together in a toast
+objek	flash-kamera	2	Old camera flash charging up with a high whine, then firing
+objek	nada-dering	4	Generic modern phone ringtone, simple marimba melody
+scifi	laser		Sci-fi laser blast, short zap
+scifi	power-up	2	Sci-fi power up, rising electronic charge
+scifi	power-down	2	Sci-fi power down, descending electronic whine fading out
+scifi	robot-beep	2	Cute robot beeping and chirping
+scifi	teleport	2	Sci-fi teleport, shimmering whoosh with electronic sparkle
+scifi	hologram	3	Hologram activating, soft digital hum and flicker
