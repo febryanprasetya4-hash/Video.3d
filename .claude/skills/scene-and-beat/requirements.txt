@@ -1,0 +1,4 @@
+scenedetect>=0.6.4
+opencv-python-headless>=4.8
+librosa>=0.10
+numpy

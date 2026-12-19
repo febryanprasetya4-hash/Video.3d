@@ -57,7 +57,8 @@ Render options (both commands):
 | Option | Default | Notes |
 |---|---|---|
 | `--format` | `vertical` | `vertical` 1080x1920, `square`, `landscape`, `original` |
-| `--fit` | `crop` | `crop` fills the frame; `blur` keeps the whole frame over a blurred copy (use for screen recordings, slides, wide group shots) |
+| `--fit` | `crop` | `crop` fixed crop; **`face` crop follows the speaker's face** (face-reframe skill, best default for talking heads); `blur` keeps the whole frame over a blurred copy (screen recordings, slides, wide group shots) |
+| `--zoom` | `1.0` | with `--fit face`: >1 crops tighter on the face |
 | `--x` / `--y` | `0.5` | crop focus, 0=left/top … 1=right/bottom. Look at a frame first to centre the speaker |
 | `--no-captions` | captions on | captions need `words.json` from step 2 |
 | `--words-per-caption` | `3` | 1–2 = punchier, 4–5 = calmer |
@@ -72,16 +73,17 @@ Render options (both commands):
 - The JSON result lists each clip's duration and size; confirm they match the plan.
 - Grab frames and look at them (crop framing, caption position, nothing cut off):
   `ffmpeg -loglevel error -ss 2 -i CLIP.mp4 -frames:v 1 -vf scale=540:-1 frame.png`
-- If the speaker is off-centre, re-render with `--x`; if faces get cut, use `--fit blur`.
+- If the speaker is off-centre, use `--fit face` (or `--x` for a fixed offset); if faces still get cut, use `--fit blur`.
 - Whisper mishears names and slang: fix words in `words.json` (text only, keep times) and re-render to correct captions.
 
 ### 6. Deliver
 Send the clips with SendUserFile, list title / length / hook for each. Large outputs belong outside git (add `*_clips/` to `.gitignore` if the work dir is inside the repo).
 
 ## Going further
+- **Tighter pacing**: run the auto-jumpcut skill on each rendered clip (or on the source first) to drop pauses and um/uh/eh; it outputs remapped `words.json` for captions.
+- **B-roll and music cuts**: scene-and-beat finds shots and beats and renders beat-synced montages.
 - **Fancier animated captions or branded intros/outros**: use the Remotion or HyperFrames skills with `words.json` as the timing source, and render the cut clip as the background video.
 - **Silence/filler removal** inside a clip: `.claude/skills/media-use/scripts/transcript-cut.mjs` (HyperFrames) or ffmpeg `silenceremove`.
-- **Faces off-centre and moving**: render two crops at different `--x` and pick per clip, or split the clip and concatenate.
 
 ## Fonts
 Captions use the bundled Inter Black / ExtraBold (`assets/fonts`, SIL OFL 1.1, see `LICENSE-Inter.txt`), so they look the same on any machine.

@@ -287,6 +287,23 @@ def filter_escape(p):
     return str(p).replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
 
 
+def face_filter(video, start, end, out, W, H, a):
+    """Face-tracking crop using the face-reframe skill."""
+    mod = SKILL_DIR.parent / "face-reframe" / "scripts"
+    if not (mod / "reframe.py").exists():
+        die("--fit face needs the face-reframe skill next to video-clipper")
+    sys.path.insert(0, str(mod))
+    import reframe  # noqa: E402
+    info = reframe.compute_path(video, start, end, aspect=W / H, zoom=a.zoom)
+    cmdfile = Path(str(out) + ".sendcmd.txt")
+    cmdfile.write_text(reframe.sendcmd_text(info, end - start, "crop"))
+    p0 = info["path"][0]
+    f = (f"[0:v]sendcmd=f='{filter_escape(cmdfile)}',"
+         f"crop=w={info['crop_w']}:h={info['crop_h']}:x={int(p0['x'])}:y={int(p0['y'])},"
+         f"scale={W}:{H}:flags=lanczos,setsar=1[v0]")
+    return f, cmdfile
+
+
 def video_filter(info, a):
     if a.format == "original":
         W = info["width"] - info["width"] % 2
@@ -318,7 +335,12 @@ def render(video, start, end, out, a, words_path):
     out = Path(out).resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
 
-    vf, W, H = video_filter(info, a)
+    cmdfile = None
+    if a.fit == "face" and a.format != "original":
+        W, H = FORMATS[a.format]
+        vf, cmdfile = face_filter(video, start, end, out, W, H, a)
+    else:
+        vf, W, H = video_filter(info, a)
     words = words_in_range(words_path, start, end) if a.captions else []
     chain = vf
     ass_path = None
@@ -348,6 +370,8 @@ def render(video, start, end, out, a, words_path):
     cmd += ["-r", f"{fps}", "-c:v", "libx264", "-preset", a.preset, "-crf", str(a.crf),
             "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)]
     run(cmd)
+    if cmdfile:
+        cmdfile.unlink(missing_ok=True)
     if ass_path and not a.keep_ass:
         ass_path.unlink(missing_ok=True)
     got = probe(out)
@@ -398,8 +422,10 @@ def cmd_probe(a):
 # -------------------------------------------------------------------- main
 def add_render_opts(p):
     p.add_argument("--format", choices=["vertical", "square", "landscape", "original"], default="vertical")
-    p.add_argument("--fit", choices=["crop", "blur"], default="crop",
-                   help="crop fills the frame; blur shows the whole frame over a blurred copy")
+    p.add_argument("--fit", choices=["crop", "face", "blur"], default="crop",
+                   help="crop: fixed crop (--x/--y); face: crop follows the speaker's face "
+                        "(face-reframe skill); blur: whole frame over a blurred copy")
+    p.add_argument("--zoom", type=float, default=1.0, help="--fit face: >1 crops tighter")
     p.add_argument("--x", type=float, default=0.5, help="crop focus, 0=left 0.5=centre 1=right")
     p.add_argument("--y", type=float, default=0.5, help="crop focus, 0=top 1=bottom")
     p.add_argument("--no-captions", dest="captions", action="store_false")
